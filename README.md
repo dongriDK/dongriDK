@@ -6,7 +6,7 @@
 
 ## 📑이력서
 
-Resume - [Link](https://decisive-promotion-347.notion.site/dongDK-d4f9d158064a45d7b3a76d846887b5d5?pvs=4)
+Resume - [Link](https://decisive-promotion-347.notion.site/4382e8effa9b817a8c1cce60e05e6884?source=copy_link)
 
 ## 
 
